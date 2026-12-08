@@ -2,12 +2,12 @@
 
 > Polarisbyte Advanced Chat Engine
 
-一个面向 DeepSeek API 的独立聊天客户端。  
-不冒充官方产品，只做自己相信的交互和长期记忆体验。
+一个主要面向 DeepSeek API 的独立聊天客户端。 
+可接入其他模型 API
 
 - 用户自行填写 API Key
 - Key 只保存在本地
-- 不做中转、不共享额度、不抓取网页版
+- 不做中转、不共享额度、不套壳抓取
 - 界面与品牌完全属于 Polarisbyte
 
 ## 核心资产
